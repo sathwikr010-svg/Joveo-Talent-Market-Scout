@@ -13,20 +13,42 @@ def intake_node(state: ScoutState):
 
     role = state.get("role", "").strip()
     location = state.get("location", "").strip()
+    experience = state.get("experience", "").strip()
+    employment_type = state.get("employment_type", "").strip()
 
     if not role:
         questions.append("Which job role are you hiring for?")
 
+    elif role.lower() in ["engineer", "developer", "analyst"]:
+        questions.append(
+            "Could you specify the engineering discipline or specialization?"
+        )
+
     if not location:
-        questions.append("Which city, region, or country should we research?")
+        questions.append(
+            "Which city, region, or country should we research?"
+        )
+
+    if not experience:
+        questions.append(
+            "What experience level are you targeting?"
+        )
+
+    if not employment_type:
+        questions.append(
+            "What employment type do you prefer?"
+        )
 
     if questions:
         return {
             "clarification_needed": True,
-            "clarification_questions": questions,
+            "clarification_questions": questions[:3],
         }
 
-    return {"clarification_needed": False}
+    return {
+        "clarification_needed": False,
+        "clarification_questions": [],
+    }
 
 
 def clarification_node(state: ScoutState):

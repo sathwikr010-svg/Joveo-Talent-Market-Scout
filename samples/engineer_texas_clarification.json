@@ -1,0 +1,17 @@
+{
+  "request": {
+    "role": "Engineer",
+    "location": "Texas",
+    "experience": "",
+    "employment_type": ""
+  },
+  "clarification_needed": true,
+  "clarification_questions": [
+    "Could you specify the engineering discipline or specialization?",
+    "What experience level are you targeting?",
+    "What employment type do you prefer?"
+  ],
+  "interrupt_triggered": true,
+  "search_started": false,
+  "result": "The agent paused and requested additional information before continuing."
+}

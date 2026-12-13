@@ -1,0 +1,110 @@
+{
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "total_postings": 100,
+    "top_employers": [
+        "Natwest Group",
+        "Amazon",
+        "Infosys Limited",
+        "Oracle",
+        "TE Connectivity"
+    ],
+    "demand_summary": "A total of 100 job postings were collected for Data Analyst in Bangalore. This represents the observed sample, not the entire job market.",
+    "recency_summary": "72 postings were published in the last 7 days. 99 postings were published in the last 30 days. Dates unavailable or invalid for 0 postings.",
+    "salary": {
+        "minimum": 180000.0,
+        "median": 1575000.0,
+        "maximum": 1950000.0,
+        "middle_50_percent": [
+            1300000.0,
+            1812500.0
+        ],
+        "pay_disclosure_share": 6.0,
+        "currency": null
+    },
+    "top_skills": [
+        {
+            "skill": "SQL",
+            "posting_count": 10
+        },
+        {
+            "skill": "ETL",
+            "posting_count": 10
+        },
+        {
+            "skill": "Apache Spark",
+            "posting_count": 6
+        },
+        {
+            "skill": "Python",
+            "posting_count": 6
+        },
+        {
+            "skill": "Machine Learning",
+            "posting_count": 4
+        },
+        {
+            "skill": "AWS",
+            "posting_count": 3
+        },
+        {
+            "skill": "Power BI",
+            "posting_count": 3
+        },
+        {
+            "skill": "MongoDB",
+            "posting_count": 2
+        },
+        {
+            "skill": "Azure",
+            "posting_count": 2
+        },
+        {
+            "skill": "Big Data",
+            "posting_count": 1
+        },
+        {
+            "skill": "Excel",
+            "posting_count": 1
+        },
+        {
+            "skill": "Data Analysis",
+            "posting_count": 1
+        },
+        {
+            "skill": "React",
+            "posting_count": 1
+        }
+    ],
+    "insights": [
+        {
+            "insight": "Only 7 out of 100 postings disclosed explicit salary information, resulting in a low pay disclosure share of 7%.",
+            "confidence": "High",
+            "posting_count": 7
+        },
+        {
+            "insight": "SQL and Python are the most heavily demanded technical skills across data analytics and engineering roles.",
+            "confidence": "High",
+            "posting_count": 33
+        },
+        {
+            "insight": "Global enterprises and multinational capability centers represent the majority of top hiring employers in Bangalore.",
+            "confidence": "High",
+            "posting_count": 100
+        }
+    ],
+    "recommendations": [
+        "Highlight core technical competencies in SQL, Python, and cloud data platforms (such as AWS and Databricks) on resumes.",
+        "Prepare for multi-stage technical assessments covering ETL pipeline development and data governance frameworks.",
+        "Monitor organizations that do not disclose salary ranges closely during initial HR screenings to align expectations."
+    ],
+    "hiring_outlook": "Competitive",
+    "run_notes": [
+        "Analyzed 100 records for the Data Analyst role in Bangalore.",
+        "Salary figures were extracted only from explicit minimum and maximum fields provided in the dataset.",
+        "AI-generated search plan created.",
+        "Search attempt 1: Data Analyst in Bangalore",
+        "Fetched 100 postings across 2 page(s).",
+        "Total unique postings collected: 100."
+    ]
+}
